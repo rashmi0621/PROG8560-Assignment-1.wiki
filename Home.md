@@ -1,0 +1,3 @@
+Welcome to the Royal Plate wiki! This repo is intended for assignment 1 submission of PROG8560 - Project Development.
+
+This is a static website of our new catering services. We are still working on the whole website. The Royal Plate provides a sumptuous food itinerary to fulfill your each and every catering need. Be it a large, mid or small sized event, our full-range of outdoor and indoor catering services cover complete food preparation and presentation for formal and informal gatherings. Bulk orders are accepted. Please feel free to contact us. We will soon provide with the furthers details of our special events. We do provide discounts on special occasions. We value our customers & want them to visit again.
